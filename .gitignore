@@ -49,3 +49,9 @@ prompt
 server.log
 # Skills directory
 /skills/
+
+# Old project directories
+/december/
+/december-ai-web/
+/december-fullstack/
+/december-v2/

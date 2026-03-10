@@ -37,7 +37,7 @@ const DEFAULT_FILES: FileNode[] = [
     <main className="min-h-screen bg-gradient-to-br from-gray-900 via-purple-900 to-black text-white p-8">
       <div className="max-w-4xl mx-auto">
         <h1 className="text-5xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
-          Welcome to December AI
+          Welcome to AICodecer
         </h1>
         <p className="text-xl text-gray-400 mb-8">
           Describe what you want to build and I'll generate the code for you.
@@ -233,7 +233,7 @@ export default function DecemberIDE() {
             <div className="w-8 h-8 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center">
               <Sparkles className="w-5 h-5" />
             </div>
-            <span className="font-semibold text-lg">December AI</span>
+            <span className="font-semibold text-lg">AICodecer</span>
             <Badge variant="outline" className="text-xs">v2.0</Badge>
           </div>
           <div className="flex items-center gap-4">
@@ -247,7 +247,7 @@ export default function DecemberIDE() {
           <div className="max-w-3xl w-full text-center space-y-8">
             <div className="space-y-4">
               <h1 className="text-5xl font-bold bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
-                December AI v2
+                AICodecer
               </h1>
               <p className="text-xl text-gray-400">
                 Full-Stack AI-Powered Development Platform
@@ -319,7 +319,7 @@ export default function DecemberIDE() {
           </Button>
           <div className="flex items-center gap-2 ml-2">
             <Sparkles className="w-4 h-4 text-blue-500" />
-            <span className="font-medium text-sm">December AI</span>
+            <span className="font-medium text-sm">AICodecer</span>
           </div>
         </div>
         <div className="flex items-center gap-2">
@@ -456,7 +456,7 @@ export default function DecemberIDE() {
                           <Bot className="w-5 h-5 text-purple-400" />
                         )}
                         <span className="text-xs text-gray-500">
-                          {msg.role === "user" ? "You" : "December AI"}
+                          {msg.role === "user" ? "You" : "AICodecer"}
                         </span>
                       </div>
                       <div className="text-sm whitespace-pre-wrap">{msg.content}</div>

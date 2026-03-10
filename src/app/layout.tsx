@@ -14,12 +14,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "December Studio - AI-Powered Web Builder",
+  title: "AICodecer - AI-Powered Web Builder",
   description: "Build full-stack web applications with AI assistance. Create, edit, and deploy Next.js apps instantly.",
-  keywords: ["AI", "Web Builder", "Next.js", "React", "Full-Stack", "Development"],
-  authors: [{ name: "December AI" }],
+  keywords: ["AI", "Web Builder", "Next.js", "React", "Full-Stack", "Development", "AICodecer"],
+  authors: [{ name: "AICodecer" }],
   openGraph: {
-    title: "December Studio - AI-Powered Web Builder",
+    title: "AICodecer - AI-Powered Web Builder",
     description: "Build full-stack web applications with AI assistance",
     type: "website",
   },
